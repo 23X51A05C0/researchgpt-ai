@@ -1,0 +1,63 @@
+===== RESEARCH PAPER 1 =====
+Title: Attention Is All You Need
+Authors: Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, Illia Polosukhin
+Year: 2017
+Journal: Neural Information Processing Systems (NeurIPS)
+
+Abstract:
+The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.
+
+Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU. On the WMT 2014 English-to-French translation task, our single model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs.
+
+Key Findings:
+- The Transformer model relies entirely on self-attention mechanisms.
+- Eliminates the need for recurrence and convolutions.
+- Achieves state-of-the-art results on machine translation benchmarks.
+- Significantly more parallelizable than RNN-based models.
+- Reduces training time considerably compared to previous architectures.
+
+===== RESEARCH PAPER 2 =====
+Title: BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding
+Authors: Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova
+Year: 2019
+Journal: NAACL-HLT 2019
+
+Abstract:
+We introduce a new language representation model called BERT, which stands for Bidirectional Encoder Representations from Transformers. Unlike recent language representation models, BERT is designed to pre-train deep bidirectional representations from unlabeled text by jointly conditioning on both left and right context in all layers. As a result, the pre-trained BERT model can be fine-tuned with just one additional output layer to create state-of-the-art models for a wide range of tasks.
+
+Key Findings:
+- BERT uses masked language modeling (MLM) for pre-training.
+- Bidirectional context improves language understanding significantly.
+- Fine-tuning BERT achieves state-of-the-art on 11 NLP benchmarks.
+- BERT-Large achieves 93.2% on SQuAD v1.1 question answering dataset.
+
+===== RESEARCH PAPER 3 =====
+Title: GPT-4 Technical Report
+Authors: OpenAI
+Year: 2023
+
+Abstract:
+We report the development of GPT-4, a large multimodal model (accepting image and text inputs, emitting text outputs) that, while less capable than humans in many real-world scenarios, exhibits human-level performance on various professional and academic benchmarks. For example, it passes a simulated bar exam with a score around the top 10% of test takers; in contrast, GPT-3.5 scored around the bottom 10%.
+
+Key Findings:
+- GPT-4 accepts both image and text inputs.
+- Demonstrates human-level performance on professional benchmarks.
+- Passes the bar exam scoring in the top 10% of test takers.
+- Trained using Reinforcement Learning from Human Feedback (RLHF).
+- Significantly outperforms GPT-3.5 across all evaluated tasks.
+
+===== RESEARCH PAPER 4 =====
+Title: Deep Residual Learning for Image Recognition
+Authors: Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun
+Year: 2016
+Journal: CVPR 2016
+
+Abstract:
+Deeper neural networks are more difficult to train. We present a residual learning framework to ease the training of networks that are substantially deeper than those used previously. We explicitly reformulate the layers as learning residual functions with reference to the layer inputs, instead of learning unreferenced functions. We provide comprehensive empirical evidence showing that these residual networks are easier to optimize, and can gain accuracy from considerably increased depth.
+
+Key Findings:
+- Introduced residual connections (skip connections) to deep networks.
+- Trained networks up to 152 layers deep on ImageNet.
+- Won 1st place on ILSVRC 2015 classification task.
+- ResNet-152 achieves 3.57% error on ImageNet test set.
+- Skip connections mitigate the vanishing gradient problem.
